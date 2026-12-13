@@ -1,0 +1,159 @@
+/* ============ style2.css: TEMPLATE ============
+   Bukan file yang dihubungkan ke HTML.
+   Salin blok yang kamu butuhkan ke style1.css, lalu ubah
+   warna, ukuran, dan jaraknya sesuai seleramu.
+   Semua blok berdiri sendiri dan hanya memakai materi pertemuan 3. */
+
+
+/* ---------- TEMPLATE 1: DASAR HALAMAN ----------
+   Selector universal dan selector element (body) */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    width: 800px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+
+/* ---------- TEMPLATE 2: JUDUL ----------
+   Selector grup: h1 dan h2 memakai aturan yang sama */
+h1, h2 {
+    font-family: Georgia, serif;
+    color: #1a1a2e;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+}
+
+
+/* ---------- TEMPLATE 3: HEADER ----------
+   Selector element, descendant (header h1), dan class (.subjudul) */
+header {
+    background-color: #1a1a2e;
+    padding: 24px;
+    margin: 0 0 16px 0;
+}
+
+header h1 {
+    color: white;
+    margin: 0 0 8px 0;
+}
+
+.subjudul {
+    color: #dddddd;
+    text-align: center;
+    margin: 0;
+}
+
+hr {
+    border: 1px solid #cccccc;
+    margin: 16px 0;
+}
+
+
+/* ---------- TEMPLATE 4: KARTU SECTION ----------
+   Box model: background, border, padding, margin */
+section {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin: 0 0 16px 0;
+}
+
+
+/* ---------- TEMPLATE 5: GAMBAR ----------
+   Selector ID (#foto) */
+#foto {
+    border: 4px solid #1a1a2e;
+    padding: 4px;
+    margin: 0 16px 8px 0;
+}
+
+
+/* ---------- TEMPLATE 6: TABEL ----------
+   Selector element dan grup (th, td) */
+table {
+    width: 100%;
+}
+
+caption {
+    font-weight: 700;
+    text-align: left;
+    margin: 0 0 8px 0;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: rgb(238, 243, 255);
+    width: 30%;
+}
+
+
+/* ---------- TEMPLATE 7: LIST ----------
+   Selector grup: ol dan ul */
+ol, ul {
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ---------- TEMPLATE 8: TEKS PENTING ----------
+   Selector element (strong) dan class (.fakta) */
+strong {
+    color: tomato;
+}
+
+.fakta {
+    background-color: hsl(54, 100%, 90%);
+    border: 1px solid #cccccc;
+    padding: 16px;
+    margin: 0;
+}
+
+
+/* ---------- TEMPLATE 9: TAUTAN ---------- */
+a {
+    color: #3d5afe;
+    font-weight: 700;
+}
+
+
+/* ---------- PALET WARNA ALTERNATIF ----------
+   Ganti nilai warna di TEMPLATE 1 sampai 8 dengan salah satu palet ini.
+
+   Palet terang
+     latar    #f5f5f5  | rgb(245, 245, 245) | hsl(0, 0%, 96%)
+     teks     #333333  | rgb(51, 51, 51)    | hsl(0, 0%, 20%)
+     aksen    #3d5afe  | rgb(61, 90, 254)   | hsl(231, 99%, 62%)
+
+   Palet gelap
+     latar    #121212  | rgb(18, 18, 18)    | hsl(0, 0%, 7%)
+     teks     #eeeeee  | rgb(238, 238, 238) | hsl(0, 0%, 93%)
+     aksen    #ffd54f  | rgb(255, 213, 79)  | hsl(45, 100%, 65%)
+
+   Palet hangat
+     latar    #fff8f0  | rgb(255, 248, 240) | hsl(30, 100%, 97%)
+     teks     #4a3728  | rgb(74, 55, 40)    | hsl(28, 30%, 22%)
+     aksen    #e64a19  | rgb(230, 74, 25)   | hsl(14, 82%, 51%)
+*/

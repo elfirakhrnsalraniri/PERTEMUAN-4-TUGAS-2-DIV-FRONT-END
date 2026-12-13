@@ -1,0 +1,126 @@
+/* style1.css - Tugas 4 (2): Biodata Artis
+   Dasar dari template style2.css, warna, font, dan jarak sudah saya ubah. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff5f7;
+    color: #3d2c2e;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    width: 780px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+/* ---------- JUDUL ---------- */
+h1, h2 {
+    font-family: Georgia, serif;
+    color: #880e4f;
+}
+
+h1 {
+    font-size: 38px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+}
+
+
+/* ---------- HEADER ---------- */
+header {
+    background-color: #880e4f;
+    padding: 20px;
+    margin: 0 0 14px 0;
+}
+
+header h1 {
+    color: white;
+    margin: 0 0 6px 0;
+}
+
+.subjudul {
+    color: #f8bbd0;
+    text-align: center;
+    margin: 0;
+}
+
+hr {
+    border: 1px solid #e0c4cc;
+    margin: 14px 0;
+}
+
+
+/* ---------- KARTU SECTION ---------- */
+section {
+    background-color: white;
+    border: 1px solid #e0c4cc;
+    padding: 18px;
+    margin: 0 0 14px 0;
+}
+
+
+/* ---------- GAMBAR ---------- */
+#foto {
+    border: 3px solid #880e4f;
+    padding: 3px;
+    margin: 0 16px 8px 0;
+}
+
+
+/* ---------- TABEL ---------- */
+table {
+    width: 100%;
+}
+
+caption {
+    font-weight: 700;
+    text-align: left;
+    margin: 0 0 8px 0;
+}
+
+th, td {
+    border: 1px solid #e0c4cc;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #fce4ec;
+    width: 30%;
+}
+
+
+/* ---------- LIST ---------- */
+ol, ul {
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ---------- TEKS PENTING ---------- */
+strong {
+    color: #ad1457;
+}
+
+.fakta {
+    background-color: #fff8e1;
+    border: 1px solid #e0c4cc;
+    padding: 14px;
+    margin: 0;
+}
+
+
+/* ---------- TAUTAN ---------- */
+a {
+    color: #ad1457;
+    font-weight: 700;
+}
